@@ -1,0 +1,18 @@
+# QC thresholds
+min_features: 200
+max_features: 2500
+max_mito_pct: 5
+
+# Normalization
+normalization_method: "LogNormalize"
+scale_factor: 10000
+n_variable_features: 2000
+
+# Dimensionality reduction
+n_pcs: 10
+
+# Clustering
+resolution: 0.5
+
+# Visualization
+top_markers_per_cluster: 5
