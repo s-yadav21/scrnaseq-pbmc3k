@@ -1,0 +1,25 @@
+name: scrnaseq
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  # Python + Snakemake
+  - python=3.11
+  - snakemake
+  - pandas
+  - numpy
+
+  # R base
+  - r-base=4.6.0
+
+  # R packages via conda-forge
+  - r-seurat
+  - r-dplyr
+  - r-ggplot2
+  - r-patchwork
+  - r-biocmanager
+  - r-rcpparmadillo
+  - graphviz
+
